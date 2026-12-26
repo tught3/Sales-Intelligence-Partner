@@ -1,7 +1,7 @@
 # STATE
 
 ## Current State
-- GSD is now initialized for `E:\Sales-Intelligence-Partner` with a local `.planning` baseline.
+- GSD is now initialized for `E:\Project\Sales-Intelligence-Partner` with a local `.planning` baseline.
 - The repository is a brownfield TypeScript monorepo with the app split across `artifacts/` and shared code in `lib/`.
 - Visit-count fallback and AI first-visit safeguards have been implemented in the sales-intelligence frontend, including doctor detail and visit-log screens.
 - Conversation-history records are now mirrored into `visit_logs` immediately when they are added, and backfilled on startup so older records are visible in the same flow.

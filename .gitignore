@@ -54,3 +54,6 @@ Thumbs.db
 .env.*.local
 *.env
 !.env.example
+
+CLAUDE.md
+.vercel
